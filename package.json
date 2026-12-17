@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "flowbite-react": "^0.10.2",
-    "next": "15.1.7",
-    "next-intl": "^3.26.5",
+    "next": "15.5.29",
+    "next-intl": "^4.9.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "zod": "^3.24.2"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
